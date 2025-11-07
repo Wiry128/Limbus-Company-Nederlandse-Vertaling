@@ -14,7 +14,7 @@
 11. herstart de game
 
 ## Meest recente aanpassing(en)
-- Pequod Harpooneer Heathcliff skills vertaald
+- alle ID namen vertaald
 
 ## Credits
 Limbus Company gemaakt door Project Moon

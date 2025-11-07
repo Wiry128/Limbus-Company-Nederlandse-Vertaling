@@ -2,119 +2,119 @@
   "dataList": [
     {
       "id": 10101,
-      "title": "LCB\nSinner",
+      "title": "LCB\nZondaar",
       "name": "Yi Sang",
       "nameWithTitle": "Yi Sang",
       "desc": "Yi Sang’s 1st Identity"
     },
     {
       "id": 10201,
-      "title": "LCB\nSinner",
+      "title": "LCB\nZondaar",
       "name": "Faust",
       "nameWithTitle": "Faust",
       "desc": "Faust’s 1st Identity"
     },
     {
       "id": 10301,
-      "title": "LCB\nSinner",
+      "title": "LCB\nZondaar",
       "name": "Don Quixote",
       "nameWithTitle": "Don Quixote",
       "desc": "Don Quixote’s 1st Identity"
     },
     {
       "id": 10401,
-      "title": "LCB\nSinner",
+      "title": "LCB\nZondaar",
       "name": "Ryōshū",
       "nameWithTitle": "Ryōshū",
       "desc": "Ryōshū’s 1st Identity"
     },
     {
       "id": 10501,
-      "title": "LCB\nSinner",
+      "title": "LCB\nZondaar",
       "name": "Meursault",
       "nameWithTitle": "Meursault",
       "desc": "Meursault’s 1st Identity"
     },
     {
       "id": 10601,
-      "title": "LCB\nSinner",
+      "title": "LCB\nZondaar",
       "name": "Hong Lu",
       "nameWithTitle": "Hong Lu",
       "desc": "Hong Lu’s 1st Identity"
     },
     {
       "id": 10701,
-      "title": "LCB\nSinner",
+      "title": "LCB\nZondaar",
       "name": "Heathcliff",
       "nameWithTitle": "Heathcliff",
       "desc": "Heathcliff’s 1st Identity"
     },
     {
       "id": 10801,
-      "title": "LCB\nSinner",
+      "title": "LCB\nZondaar",
       "name": "Ishmael",
       "nameWithTitle": "Ishmael",
       "desc": "Ishmael’s 1st Identity"
     },
     {
       "id": 10901,
-      "title": "LCB\nSinner",
+      "title": "LCB\nZondaar",
       "name": "Rodion",
       "nameWithTitle": "Rodion",
       "desc": "Rodion’s 1st Identity"
     },
     {
       "id": 11001,
-      "title": "LCB\nSinner",
+      "title": "LCB\nZondaar",
       "name": "Sinclair",
       "nameWithTitle": "Sinclair",
       "desc": "Sinclair’s 1st Identity"
     },
     {
       "id": 11101,
-      "title": "LCB\nSinner",
+      "title": "LCB\nZondaar",
       "name": "Outis",
       "nameWithTitle": "Outis",
       "desc": "Outis’s 1st Identity"
     },
     {
       "id": 11201,
-      "title": "LCB\nSinner",
+      "title": "LCB\nZondaar",
       "name": "Gregor",
       "nameWithTitle": "Gregor",
       "desc": "Gregor’s 1st Identity"
     },
     {
       "id": 10102,
-      "title": "Seven Assoc.\nSouth Section 6",
+      "title": "Seven Assoc.\nZuid Sectie 6",
       "name": "Yi Sang",
       "nameWithTitle": "Yi Sang",
       "desc": "Yi Sang’s 2nd Identity"
     },
     {
       "id": 10202,
-      "title": "W Corp. L2\nCleanup Agent",
+      "title": "W Corp. L2\nSchoonmaak Agent",
       "name": "Faust",
       "nameWithTitle": "Faust",
       "desc": "Faust’s 2nd Identity"
     },
     {
       "id": 10302,
-      "title": "W Corp. L3\nCleanup Agent",
+      "title": "W Corp. L3\nSchoonmaak Agent",
       "name": "Don Quixote",
       "nameWithTitle": "Don Quixote",
       "desc": "Don Quixote’s 2nd Identity"
     },
     {
       "id": 10402,
-      "title": "Seven Assoc.\nSouth Section 6",
+      "title": "Seven Assoc.\nZuid Sectie 6",
       "name": "Ryōshū",
       "nameWithTitle": "Ryōshū",
       "desc": "Ryōshū’s 2nd Identity"
     },
     {
       "id": 10502,
-      "title": "Liu Assoc.\nSouth Section 6",
+      "title": "Liu Assoc.\nZuid Sectie 6",
       "name": "Meursault",
       "nameWithTitle": "Meursault",
       "desc": "Meursault’s 2nd Identity"
@@ -128,14 +128,14 @@
     },
     {
       "id": 10702,
-      "title": "Shi Assoc.\nSouth Section 5",
+      "title": "Shi Assoc.\nZuid Sectie 5",
       "name": "Heathcliff",
       "nameWithTitle": "Heathcliff",
       "desc": "Heathcliff’s 2nd Identity"
     },
     {
       "id": 10802,
-      "title": "R Corp. 4th Pack\nReindeer",
+      "title": "R Corp. 4e Roedel\nRendier",
       "name": "Ishmael",
       "nameWithTitle": "Ishmael",
       "desc": "Ishmael’s 2nd Identity"
@@ -163,7 +163,7 @@
     },
     {
       "id": 11202,
-      "title": "Liu Assoc.\nSouth Section 6",
+      "title": "Liu Assoc.\nZuid Sectie 6",
       "name": "Gregor",
       "nameWithTitle": "Gregor",
       "desc": "Gregor’s 2nd Identity"
@@ -177,7 +177,7 @@
     },
     {
       "id": 10203,
-      "title": "Lobotomy Corp. Remnant",
+      "title": "Lobotomy Corp. Restant",
       "name": "Faust",
       "nameWithTitle": "Faust",
       "desc": "Faust’s 3rd Identity"
@@ -191,63 +191,63 @@
     },
     {
       "id": 10503,
-      "title": "W Corp. L2\nCleanup Agent",
+      "title": "W Corp. L2\nSchoonmaak Agent",
       "name": "Meursault",
       "nameWithTitle": "Meursault",
       "desc": "Meursault’s 3rd Identity"
     },
     {
       "id": 10603,
-      "title": "Tingtang Gang\nGangleader",
+      "title": "Tingtang Gang\nGangleider",
       "name": "Hong Lu",
       "nameWithTitle": "Hong Lu",
       "desc": "Hong Lu’s 3rd Identity"
     },
     {
       "id": 10703,
-      "title": "R Corp. 4th Pack\nRabbit",
+      "title": "R Corp. 4e Roedel\nKonijn",
       "name": "Heathcliff",
       "nameWithTitle": "Heathcliff",
       "desc": "Heathcliff’s 3rd Identity"
     },
     {
       "id": 10803,
-      "title": "Shi Assoc.\nSouth Section 5",
+      "title": "Shi Assoc.\nZuid Sectie 5",
       "name": "Ishmael",
       "nameWithTitle": "Ishmael",
       "desc": "Ishmael’s 3rd Identity"
     },
     {
       "id": 10903,
-      "title": "LCCB\nAssistant Manager",
+      "title": "LCCB\nAssistent Manager",
       "name": "Rodion",
       "nameWithTitle": "Rodion",
       "desc": "Rodion’s 3rd Identity"
     },
     {
       "id": 11003,
-      "title": "Zwei Assoc.\nSouth Section 6",
+      "title": "Zwei Assoc.\nZuid Sectie 6",
       "name": "Sinclair",
       "nameWithTitle": "Sinclair",
       "desc": "Sinclair’s 3rd Identity"
     },
     {
       "id": 11103,
-      "title": "G Corp.\nHead Manager",
+      "title": "G Corp.\nHoofdmanager",
       "name": "Outis",
       "nameWithTitle": "Outis",
       "desc": "Outis’s 3rd Identity"
     },
     {
       "id": 11203,
-      "title": "G Corp.\nManager Corporal",
+      "title": "G Corp.\nManager Corporaal",
       "name": "Gregor",
       "nameWithTitle": "Gregor",
       "desc": "Gregor’s 3rd Identity"
     },
     {
       "id": 10804,
-      "title": "LCCB\nAssistant Manager",
+      "title": "LCCB\nAssistent Manager",
       "name": "Ishmael",
       "nameWithTitle": "Ishmael",
       "desc": "Ishmael’s 4th Identity"
@@ -261,7 +261,7 @@
     },
     {
       "id": 10303,
-      "title": "Shi Assoc.\nSouth Section 5 Director",
+      "title": "Shi Assoc.\nZuid Sectie 5 Directeur",
       "name": "Don Quixote",
       "nameWithTitle": "Don Quixote",
       "desc": "Don Quixote’s 3rd Identity"
@@ -282,7 +282,7 @@
     },
     {
       "id": 10204,
-      "title": "The One Who Grips",
+      "title": "Degene Die Grijpt",
       "name": "Faust",
       "nameWithTitle": "Faust",
       "desc": "Faust’s 4th Identity"
@@ -296,14 +296,14 @@
     },
     {
       "id": 11104,
-      "title": "Seven Assoc.\nSouth Section 6 Director",
+      "title": "Seven Assoc.\nZuid Sectie 6 Directeur",
       "name": "Outis",
       "nameWithTitle": "Outis",
       "desc": "Outis’s 4th Identity"
     },
     {
       "id": 10604,
-      "title": "Liu Assoc.\nSouth Section 5",
+      "title": "Liu Assoc.\nZuid Sectie 5",
       "name": "Hong Lu",
       "nameWithTitle": "Hong Lu",
       "desc": "Hong Lu’s 4th Identity"
@@ -331,280 +331,280 @@
     },
     {
       "id": 11005,
-      "title": "The One Who Shall Grip",
+      "title": "Degene Die Zal Grijpen",
       "name": "Sinclair",
       "nameWithTitle": "Sinclair",
       "desc": "Sinclair’s 5th Identity"
     },
     {
       "id": 10905,
-      "title": "Rosespanner Workshop\nRep",
+      "title": "Rosespanner Werkplaats\nVertegenwoordiger",
       "name": "Rodion",
       "nameWithTitle": "Rodion",
       "desc": "Rodion’s 5th Identity"
     },
     {
       "id": 10505,
-      "title": "Rosespanner Workshop Fixer",
+      "title": "Rosespanner Werkplaats Fixer",
       "name": "Meursault",
       "nameWithTitle": "Meursault",
       "desc": "Meursault’s 5th Identity"
     },
     {
       "id": 10705,
-      "title": "Lobotomy E.G.O::\nSunshower",
+      "title": "Lobotomy E.G.O::\nZonnendouche",
       "name": "Heathcliff",
       "nameWithTitle": "Heathcliff",
       "desc": "Heathcliff’s 5th Identity"
     },
     {
       "id": 11205,
-      "title": "Rosespanner Workshop\nFixer",
+      "title": "Rosespanner Werkplaats\nFixer",
       "name": "Gregor",
       "nameWithTitle": "Gregor",
       "desc": "Gregor’s 5th Identity"
     },
     {
       "id": 10104,
-      "title": "Effloresced E.G.O::Spicebush",
+      "title": "Uitgebloeide E.G.O::Kruidenbos",
       "name": "Yi Sang",
       "nameWithTitle": "Yi Sang",
       "desc": "Yi Sang’s 4th Identity"
     },
     {
       "id": 10805,
-      "title": "Lobotomy E.G.O::Sloshing",
+      "title": "Lobotomy E.G.O::Klotsend",
       "name": "Ishmael",
       "nameWithTitle": "Ishmael",
       "desc": "Ishmael’s 5th Identity"
     },
     {
       "id": 10605,
-      "title": "K Corp. Class 3\nExcision Staff",
+      "title": "K Corp. Class 3\nExcisie Personeel",
       "name": "Hong Lu",
       "nameWithTitle": "Hong Lu",
       "desc": "Hong Lu’s 5th Identity"
     },
     {
       "id": 11006,
-      "title": "Lobotomy E.G.O::Red Sheet",
+      "title": "Lobotomy E.G.O::Rood Blad",
       "name": "Sinclair",
       "nameWithTitle": "Sinclair",
       "desc": "Sinclair’s 6th Identity"
     },
     {
       "id": 10806,
-      "title": "Liu Assoc.\nSouth Section 4",
+      "title": "Liu Assoc.\nZuid Sectie 4",
       "name": "Ishmael",
       "nameWithTitle": "Ishmael",
       "desc": "Ishmael’s 6th Identity"
     },
     {
       "id": 10506,
-      "title": "R Corp. 4th Pack\nRhino",
+      "title": "R Corp. 4e Roedel\nNeushoorn",
       "name": "Meursault",
       "nameWithTitle": "Meursault",
       "desc": "Meursault’s 6th Identity"
     },
     {
       "id": 10906,
-      "title": "Zwei Assoc.\nSouth Section 5",
+      "title": "Zwei Assoc.\nZuid Sectie 5",
       "name": "Rodion",
       "nameWithTitle": "Rodion",
       "desc": "Rodion’s 6th Identity"
     },
     {
       "id": 10305,
-      "title": "Cinq Assoc.\nSouth Section 5 Director",
+      "title": "Cinq Assoc.\nZuid Sectie 5 Directeur",
       "name": "Don Quixote",
       "nameWithTitle": "Don Quixote",
       "desc": "Don Quixote’s 5th Identity"
     },
     {
       "id": 10807,
-      "title": "Molar Boatworks\nFixer",
+      "title": "Molar Bootwerken\nFixer",
       "name": "Ishmael",
       "nameWithTitle": "Ishmael",
       "desc": "Ishmael’s 7th Identity"
     },
     {
       "id": 11007,
-      "title": "Molar Boatworks\nFixer",
+      "title": "Molar Bootwerken\nFixer",
       "name": "Sinclair",
       "nameWithTitle": "Sinclair",
       "desc": "Sinclair’s 7th Identity"
     },
     {
       "id": 11206,
-      "title": "Zwei Assoc.\nSouth Section 4",
+      "title": "Zwei Assoc.\nZuid Sectie 4",
       "name": "Gregor",
       "nameWithTitle": "Gregor",
       "desc": "Gregor’s 6th Identity"
     },
     {
       "id": 10205,
-      "title": "Zwei Assoc.\nSouth Section 4",
+      "title": "Zwei Assoc.\nZuid Sectie 4",
       "name": "Faust",
       "nameWithTitle": "Faust",
       "desc": "Faust’s 5th Identity"
     },
     {
       "id": 10405,
-      "title": "W Corp. L3\nCleanup Agent",
+      "title": "W Corp. L3\nSchoonmaak Agent",
       "name": "Ryōshū",
       "nameWithTitle": "Ryōshū",
       "desc": "Ryōshū’s 5th Identity"
     },
     {
       "id": 10606,
-      "title": "W Corp. L2\nCleanup Agent",
+      "title": "W Corp. L2\nSchoonmaak Agent",
       "name": "Hong Lu",
       "nameWithTitle": "Hong Lu",
       "desc": "Hong Lu’s 6th Identity"
     },
     {
       "id": 10206,
-      "title": "Seven Assoc.\nSouth Section 4",
+      "title": "Seven Assoc.\nZuid Sectie 4",
       "name": "Faust",
       "nameWithTitle": "Faust",
       "desc": "Faust’s 6th Identity"
     },
     {
       "id": 10706,
-      "title": "Seven Assoc.\nSouth Section 4",
+      "title": "Seven Assoc.\nZuid Sectie 4",
       "name": "Heathcliff",
       "nameWithTitle": "Heathcliff",
       "desc": "Heathcliff’s 6th Identity"
     },
     {
       "id": 10105,
-      "title": "Molar Office\nFixer",
+      "title": "Molar Bureau\nFixer",
       "name": "Yi Sang",
       "nameWithTitle": "Yi Sang",
       "desc": "Yi Sang's 5th Identity"
     },
     {
       "id": 11105,
-      "title": "Molar Office\nFixer",
+      "title": "Molar Bureau\nFixer",
       "name": "Outis",
       "nameWithTitle": "Outis",
       "desc": "Outis's 5th Identity"
     },
     {
       "id": 10907,
-      "title": "Dieci Assoc.\nSouth Section 4",
+      "title": "Dieci Assoc.\nZuid Sectie 4",
       "name": "Rodion",
       "nameWithTitle": "Rodion",
       "desc": "Rodion's 7th Identity"
     },
     {
       "id": 10207,
-      "title": "Lobotomy E.G.O::Regret",
+      "title": "Lobotomy E.G.O::Spijt",
       "name": "Faust",
       "nameWithTitle": "Faust",
       "desc": "Faust’s 7th Identity"
     },
     {
       "id": 10607,
-      "title": "Hook Office\nFixer",
+      "title": "Hook bureau\nFixer",
       "name": "Hong Lu",
       "nameWithTitle": "Hong Lu",
       "desc": "Hong Lu's 7th Identity"
     },
     {
       "id": 10106,
-      "title": "W Corp. L3\nCleanup Agent",
+      "title": "W Corp. L3\nSchoonmaak Agent",
       "name": "Yi Sang",
       "nameWithTitle": "Yi Sang",
       "desc": "Yi Sang's 6th Identity"
     },
     {
       "id": 11207,
-      "title": "Twinhook Pirates\nFirst Mate",
+      "title": "Twinhook Piraten\nEerste Stuurman",
       "name": "Gregor",
       "nameWithTitle": "Gregor",
       "desc": "Gregor's 7th Identity"
     },
     {
       "id": 10406,
-      "title": "LCCB\nAssistant Manager",
+      "title": "LCCB\nAssistent Manager",
       "name": "Ryōshū",
       "nameWithTitle": "Ryōshū",
       "desc": "Ryōshū’s 6th Identity"
     },
     {
       "id": 10306,
-      "title": "The Middle\nLittle Sister",
+      "title": "De Middel\nKleine Zus",
       "name": "Don Quixote",
       "nameWithTitle": "Don Quixote",
       "desc": "Don Quixote’s 6th Identity"
     },
     {
       "id": 10507,
-      "title": "The Middle\nLittle Brother",
+      "title": "De Middel\nKleine Broer",
       "name": "Meursault",
       "nameWithTitle": "Meursault",
       "desc": "Meursault’s 7th Identity"
     },
     {
       "id": 10707,
-      "title": "The Pequod\nHarpooneer",
+      "title": "De Pequod\nHarpoenier",
       "name": "Heathcliff",
       "nameWithTitle": "Heathcliff",
       "desc": "Heathcliff's 7th Identity"
     },
     {
       "id": 10107,
-      "title": "The Pequod\nFirst Mate",
+      "title": "De Pequod\nEerste Stuurman",
       "name": "Yi Sang",
       "nameWithTitle": "Yi Sang",
       "desc": "Yi Sang's 7th Identity"
     },
     {
       "id": 11008,
-      "title": "Cinq Assoc.\nSouth Section 4 Director",
+      "title": "Cinq Assoc.\nZuid Sectie 4 Directeur",
       "name": "Sinclair",
       "nameWithTitle": "Sinclair",
       "desc": "Sinclair’s 8th Identity"
     },
     {
       "id": 11106,
-      "title": "Cinq Assoc.\nSouth Section 4",
+      "title": "Cinq Assoc.\nZuid Sectie 4",
       "name": "Outis",
       "nameWithTitle": "Outis",
       "desc": "Outis's 6th Identity"
     },
     {
       "id": 11107,
-      "title": "Lobotomy E.G.O::Magic Bullet",
+      "title": "Lobotomy E.G.O::Magische Kogel",
       "name": "Outis",
       "nameWithTitle": "Outis",
       "desc": "Outis's 7th Identity"
     },
     {
       "id": 10307,
-      "title": "Lobotomy E.G.O::Lantern",
+      "title": "Lobotomy E.G.O::Lantaarn",
       "name": "Don Quixote",
       "nameWithTitle": "Don Quixote",
       "desc": "Don Quixote’s 7th Identity"
     },
     {
       "id": 10608,
-      "title": "Dieci Assoc.\nSouth Section 4",
+      "title": "Dieci Assoc.\nZuid Sectie 4",
       "name": "Hong Lu",
       "nameWithTitle": "Hong Lu",
       "desc": "Hong Lu's 8th Identity"
     },
     {
       "id": 10108,
-      "title": "Dieci Assoc.\nSouth Section 4",
+      "title": "Dieci Assoc.\nZuid Sectie 4",
       "name": "Yi Sang",
       "nameWithTitle": "Yi Sang",
       "desc": "Yi Sang's 8th Identity"
     },
     {
       "id": 10808,
-      "title": "The Pequod\nCaptain",
+      "title": "De Pequod\nKapitein",
       "name": "Ishmael",
       "nameWithTitle": "Ishmael",
       "desc": "Ishmael’s 8th Identity"
@@ -632,56 +632,56 @@
     },
     {
       "id": 11208,
-      "title": "Kurokumo Clan\nCaptain",
+      "title": "Kurokumo Clan\nKapitein",
       "name": "Gregor",
       "nameWithTitle": "Gregor",
       "desc": "Gregor's 8th Identity"
     },
     {
       "id": 10908,
-      "title": "Liu Assoc.\nSouth Section 4 Director",
+      "title": "Liu Assoc.\nZuid Sectie 4 Directeur",
       "name": "Rodion",
       "nameWithTitle": "Rodion",
       "desc": "Rodion's 8th Identity"
     },
     {
       "id": 10407,
-      "title": "Liu Assoc.\nSouth Section 4",
+      "title": "Liu Assoc.\nZuid Sectie 4",
       "name": "Ryōshū",
       "nameWithTitle": "Ryōshū",
       "desc": "Ryōshū's 7th Identity"
     },
     {
       "id": 10708,
-      "title": "Öufi Assoc.\nSouth Section 3",
+      "title": "Öufi Assoc.\nZuid Sectie 3",
       "name": "Heathcliff",
       "nameWithTitle": "Heathcliff",
       "desc": "Heathcliff's 8th Identity"
     },
     {
       "id": 11108,
-      "title": "Wuthering Heights\nChief Butler",
+      "title": "Woeste Hoogten\nHoofdbutler",
       "name": "Outis",
       "nameWithTitle": "Outis",
       "desc": "Outis's 8th Identity"
     },
     {
       "id": 10509,
-      "title": "Dead Rabbits\nBoss",
+      "title": "Dead Rabbits\nBaas",
       "name": "Meursault",
       "nameWithTitle": "Meursault",
       "desc": "Meursault’s 9th Identity"
     },
     {
       "id": 11209,
-      "title": "Edgar Family\nHeir",
+      "title": "Edgar Familie\nErfgenaam",
       "name": "Gregor",
       "nameWithTitle": "Gregor",
       "desc": "Gregor's 9th Identity"
     },
     {
       "id": 10209,
-      "title": "Wuthering Heights\nButler",
+      "title": "Woeste Hoogten\nButler",
       "name": "Faust",
       "nameWithTitle": "Faust",
       "desc": "Faust's 9th Identity"
@@ -695,35 +695,35 @@
     },
     {
       "id": 10408,
-      "title": "Edgar Family\nChief Butler",
+      "title": "Edgar Familie\nHoofdbutler",
       "name": "Ryōshū",
       "nameWithTitle": "Ryōshū",
       "desc": "Ryōshū's 8th Identity"
     },
     {
       "id": 10809,
-      "title": "Edgar Family\nButler",
+      "title": "Edgar Familie\nButler",
       "name": "Ishmael",
       "nameWithTitle": "Ishmael",
       "desc": "Ishmael’s 9th Identity"
     },
     {
       "id": 11009,
-      "title": "Dawn Office\nFixer",
+      "title": "Dawn Bureau\nFixer",
       "name": "Sinclair",
       "nameWithTitle": "Sinclair",
       "desc": "Sinclair's 9th Identity"
     },
     {
       "id": 10109,
-      "title": "The Ring Pointillist\nStudent",
+      "title": "De Ring Pointillist\nStudent",
       "name": "Yi Sang",
       "nameWithTitle": "Yi Sang",
       "desc": "Yi Sang's 9th Identity"
     },
     {
       "id": 11109,
-      "title": "The Ring Pointillist\nStudent",
+      "title": "De Ring Pointillist\nStudent",
       "name": "Outis",
       "nameWithTitle": "Outis",
       "desc": "Outis's 9th Identity"
@@ -744,168 +744,168 @@
     },
     {
       "id": 10309,
-      "title": "T Corp. Class 3\nCollection Staff",
+      "title": "T Corp. Class 3\nCollectie Personeel",
       "name": "Don Quixote",
       "nameWithTitle": "Don Quixote",
       "desc": "Don Quixote’s 9th Identity"
     },
     {
       "id": 10909,
-      "title": "T Corp. Class 2\nCollection Staff",
+      "title": "T Corp. Class 2\nCollectie Personeel",
       "name": "Rodion",
       "nameWithTitle": "Rodion",
       "desc": "Rodion's 9th Identity"
     },
     {
       "id": 10510,
-      "title": "Dieci Assoc.\nSouth Section 4 Director",
+      "title": "Dieci Assoc.\nZuid Sectie 4 Directeur",
       "name": "Meursault",
       "nameWithTitle": "Meursault",
       "desc": "Meursault’s 10th Identity"
     },
     {
       "id": 11110,
-      "title": "W Corp. L3\nCleanup Captain",
+      "title": "W Corp. L3\nSchoonmaak Kapitein",
       "name": "Outis",
       "nameWithTitle": "Outis",
       "desc": "Outis’s 10th Identity"
     },
     {
       "id": 10210,
-      "title": "MultiCrack Office\nRep",
+      "title": "MultiCrack Bureau\nVertegenwoordiger",
       "name": "Faust",
       "nameWithTitle": "Faust",
       "desc": "Faust's 10th Identity"
     },
     {
       "id": 10709,
-      "title": "MultiCrack Office\nFixer",
+      "title": "MultiCrack Bureau\nFixer",
       "name": "Heathcliff",
       "nameWithTitle": "Heathcliff",
       "desc": "Heathcliff's 9th Identity"
     },
     {
       "id": 10710,
-      "title": "Wild Hunt",
+      "title": "Wilde Jacht",
       "name": "Heathcliff",
       "nameWithTitle": "Heathcliff",
       "desc": "Heathcliff’s 10th Identity"
     },
     {
       "id": 10110,
-      "title": "Lobotomy E.G.O::\nSolemn Lament",
+      "title": "Lobotomy E.G.O::\nPlechtige Klaagzang",
       "name": "Yi Sang",
       "nameWithTitle": "Yi Sang",
       "desc": "Yi Sang's 10th Identity"
     },
     {
       "id": 10410,
-      "title": "Lobotomy E.G.O::\nRed Eyes &\nPenitence",
+      "title": "Lobotomy E.G.O::\nRode Ogen & Berouw",
       "name": "Ryōshū",
       "nameWithTitle": "Ryōshū",
       "desc": "Ryōshū's 10th Identity"
     },
     {
       "id": 10910,
-      "title": "Devyat' Assoc.\nNorth Section 3",
+      "title": "Devyat' Assoc.\nNoord Sectie 3",
       "name": "Rodion",
       "nameWithTitle": "Rodion",
       "desc": "Rodion's 10th Identity"
     },
     {
       "id": 10810,
-      "title": "Zwei Assoc.\nWest Section 3",
+      "title": "Zwei Assoc.\nWest Sectie 3",
       "name": "Ishmael",
       "nameWithTitle": "Ishmael",
       "desc": "Ishmael's 10th Identity"
     },
     {
       "id": 10511,
-      "title": "Cinq Assoc.\nWest Section 3",
+      "title": "Cinq Assoc.\nWest Sectie 3",
       "name": "Meursault",
       "nameWithTitle": "Meursault",
       "desc": "Meursault’s 11th Identity"
     },
     {
       "id": 11010,
-      "title": "Zwei Assoc.\nWest Section 3",
+      "title": "Zwei Assoc.\nWest Sectie 3",
       "name": "Sinclair",
       "nameWithTitle": "Sinclair",
       "desc": "Sinclair’s 10th Identity"
     },
     {
       "id": 11111,
-      "title": "The Barber\nof La Manchaland",
+      "title": "De Barbier\nvan La Manchaland",
       "name": "Outis",
       "nameWithTitle": "Outis",
       "desc": "Outis’s 11th Identity"
     },
     {
       "id": 10610,
-      "title": "Fanghunt Office\nFixer",
+      "title": "Fanghunt Bureau\nFixer",
       "name": "Hong Lu",
       "nameWithTitle": "Hong Lu",
       "desc": "Hong Lu’s 10th Identity"
     },
     {
       "id": 11210,
-      "title": "The Priest\nof La Manchaland",
+      "title": "De Priester\nvan La Manchaland",
       "name": "Gregor",
       "nameWithTitle": "Gregor",
       "desc": "Gregor’s 10th Identity"
     },
     {
       "id": 10911,
-      "title": "The Princess\nof La Manchaland",
+      "title": "De Princes\nan La Manchaland",
       "name": "Rodion",
       "nameWithTitle": "Rodion",
       "desc": "Rodion's 11th Identity"
     },
     {
       "id": 11011,
-      "title": "Devyat' Assoc.\nNorth Section 3",
+      "title": "Devyat' Assoc.\nNoord Sectie 3",
       "name": "Sinclair",
       "nameWithTitle": "Sinclair",
       "desc": "Sinclair’s 11th Identity"
     },
     {
       "id": 10310,
-      "title": "The Manager\nof La Manchaland",
+      "title": "De Manager\nvan La Manchaland",
       "name": "Don Quixote",
       "nameWithTitle": "Don Quixote",
       "desc": "Don Quixote’s 10th Identity"
     },
     {
       "id": 10611,
-      "title": "Full-Stop Office\nRep",
+      "title": "Full-Stop Bureau\nVertegenwoordiger",
       "name": "Hong Lu",
       "nameWithTitle": "Hong Lu",
       "desc": "Hong Lu’s 11th Identity"
     },
     {
       "id": 10711,
-      "title": "Full-Stop Office\nFixer",
+      "title": "Full-Stop Bureau\nFixer",
       "name": "Heathcliff",
       "nameWithTitle": "Heathcliff",
       "desc": "Heathcliff’s 11th Identity"
     },
     {
       "id": 10211,
-      "title": "LCE E.G.O::\nArdor Blossom\nStar",
+      "title": "LCE E.G.O::\nHartstocht Bloesem\nSter",
       "name": "Faust",
       "nameWithTitle": "Faust",
       "desc": "Faust's 11th Identity"
     },
     {
       "id": 10111,
-      "title": "LCE E.G.O::\nLantern",
+      "title": "LCE E.G.O::\nLantaarn",
       "name": "Yi Sang",
       "nameWithTitle": "Yi Sang",
       "desc": "Yi Sang's 11th Identity"
     },
     {
       "id": 10811,
-      "title": "Kurokumo Clan\nCaptain",
+      "title": "Kurokumo Clan\nKapitein",
       "name": "Ishmael",
       "nameWithTitle": "Ishmael",
       "desc": "Ishmael's 11th Identity"
@@ -919,168 +919,168 @@
     },
     {
       "id": 10112,
-      "title": "Liu Assoc.\nSouth Section 3",
+      "title": "Liu Assoc.\nZuid Sectie 3",
       "name": "Yi Sang",
       "nameWithTitle": "Yi Sang",
       "desc": "Yi Sang's 12th Identity"
     },
     {
       "id": 10311,
-      "title": "Cinq Assoc.\nEast Section 3",
+      "title": "Cinq Assoc.\nOost Sectie 3",
       "name": "Don Quixote",
       "nameWithTitle": "Don Quixote",
       "desc": "Don Quixote's 11th Identity"
     },
     {
       "id": 11211,
-      "title": "Firefist Office\nSurvivor",
+      "title": "Firefist Bureau\nOverlevende",
       "name": "Gregor",
       "nameWithTitle": "Gregor",
       "desc": "Gregor’s 11th Identity"
     },
     {
       "id": 11112,
-      "title": "Heishou Pack - Mao Branch",
+      "title": "Heishou Roedel - Mao Aftakking",
       "name": "Outis",
       "nameWithTitle": "Outis",
       "desc": "Outis’s 12th Identity"
     },
     {
       "id": 10411,
-      "title": "Heishou Pack - Mao Branch",
+      "title": "Heishou Roedel - Mao Aftakking",
       "name": "Ryōshū",
       "nameWithTitle": "Ryōshū",
       "desc": "Ryōshū's 11th Identity"
     },
     {
       "id": 11012,
-      "title": "The Middle\nLittle Brother",
+      "title": "De Middel\nKleine Broer",
       "name": "Sinclair",
       "nameWithTitle": "Sinclair",
       "desc": "Sinclair’s 12th Identity"
     },
     {
       "id": 10612,
-      "title": "R Corp. 4th Pack\nReindeer",
+      "title": "R Corp. 4e Roedel\nRendier",
       "name": "Hong Lu",
       "nameWithTitle": "Hong Lu",
       "desc": "Hong Lu’s 12th Identity"
     },
     {
       "id": 11212,
-      "title": "Heishou Pack - Si Branch",
+      "title": "Heishou Roedel - Si Aftakking",
       "name": "Gregor",
       "nameWithTitle": "Gregor",
       "desc": "Gregor’s 12th Identity"
     },
     {
       "id": 10912,
-      "title": "Heishou Pack - Si Branch",
+      "title": "Heishou Roedel - Si Aftakking",
       "name": "Rodion",
       "nameWithTitle": "Rodion",
       "desc": "Rodion's 12th Identity"
     },
     {
       "id": 10212,
-      "title": "Heishou Pack -\nMao Branch Adept",
+      "title": "Heishou Roedel -\nMao Aftakking Expert",
       "name": "Faust",
       "nameWithTitle": "Faust",
       "desc": "Faust's 12th Identity"
     },
     {
       "id": 10812,
-      "title": "Family Hierarch Candidate",
+      "title": "Familiehiërarchie Kandidaat",
       "name": "Ishmael",
       "nameWithTitle": "Ishmael",
       "desc": "Ishmael's 12th Identity"
     },
     {
       "id": 10512,
-      "title": "The Thumb\nEast Capo IIII",
+      "title": "De Duim\nOost Capo IIII",
       "name": "Meursault",
       "nameWithTitle": "Meursault",
       "desc": "Meursault’s 12th Identity"
     },
     {
       "id": 11013,
-      "title": "The Thumb\nEast Soldato II",
+      "title": "De Duim\nOost Soldato II",
       "name": "Sinclair",
       "nameWithTitle": "Sinclair",
       "desc": "Sinclair’s 13th Identity"
     },
     {
       "id": 10113,
-      "title": "N Corp. E.G.O::\nFell Bullet",
+      "title": "N Corp. E.G.O::\nVelkogel",
       "name": "Yi Sang",
       "nameWithTitle": "Yi Sang",
       "desc": "Yi Sang's 13th Identity"
     },
     {
       "id": 10312,
-      "title": "Lobotomy E.G.O::\nIn the Name of\nLove and Hate",
+      "title": "Lobotomy E.G.O::\nIn de Naam van\nLiefde en Haat",
       "name": "Don Quixote",
       "nameWithTitle": "Don Quixote",
       "desc": "Don Quixote's 12th Identity"
     },
     {
       "id": 10913,
-      "title": "Lobotomy E.G.O::\nThe Sword Sharpened\nwith Tears",
+      "title": "Lobotomy E.G.O::\nHet Zwaard Geslepen\nmet Tranen",
       "name": "Rodion",
       "nameWithTitle": "Rodion",
       "desc": "Rodion's 13th Identity"
     },
     {
       "id": 11113,
-      "title": "T Corp. Class 3\nVDCU Staff",
+      "title": "T Corp. Class 3\nVDCU personeel",
       "name": "Outis",
       "nameWithTitle": "Outis",
       "desc": "Outis’s 13th Identity"
     },
     {
       "id": 10613,
-      "title": "The Lord\nof Hongyuan",
+      "title": "De Heer\nvan Hongyuan",
       "name": "Hong Lu",
       "nameWithTitle": "Hong Lu",
       "desc": "Hong Lu's 13th Identity"
     },
     {
       "id": 11014,
-      "title": "Heishou Pack -\nYou Branch",
+      "title": "Heishou Roedel -\nYou Aftakking",
       "name": "Sinclair",
       "nameWithTitle": "Sinclair",
       "desc": "Sinclair’s 14th Identity"
     },
     {
       "id": 10114,
-      "title": "Heishou Pack -\nWu Branch Adept",
+      "title": "Heishou Roedel -\nWu Aftakking Expert",
       "name": "Yi Sang",
       "nameWithTitle": "Yi Sang",
       "desc": "Yi Sang's 14th Identity"
     },
     {
       "id": 10412,
-      "title": "N Corp. E.G.O::\nContempt, Awe",
+      "title": "N Corp. E.G.O::\nMinachting, Ontzag",
       "name": "Ryōshū",
       "nameWithTitle": "Ryōshū",
       "desc": "Ryōshū's 12th Identity"
     },
     {
       "id": 10213,
-      "title": "Shi Assoc.\nEast Section 3",
+      "title": "Shi Assoc.\nOost Sectie 3",
       "name": "Faust",
       "nameWithTitle": "Faust",
       "desc": "Faust's 13th Identity"
     },
     {
       "id": 10513,
-      "title": "The Prince of La Manchaland",
+      "title": "De Prins van La Manchaland",
       "name": "Meursault",
       "nameWithTitle": "Meursault",
       "desc": "Meursault’s 13th Identity"
     },
     {
       "id": 10713,
-      "title": "W Corp. L4\nCleanup Agent -\nCCA",
+      "title": "W Corp. L4\nSchoonmaak Agent\nCCA",
       "name": "Heathcliff",
       "nameWithTitle": "Heathcliff",
       "desc": "Heathcliff’s 13th Identity"
@@ -1094,7 +1094,7 @@
     },
     {
       "id": 10813,
-      "title": "Jeong's Office Rep",
+      "title": "Jeong's Bureau\nVertegenwoordiger",
       "name": "Ishmael",
       "nameWithTitle": "Ishmael",
       "desc": "Ishmael's 13th Identity"
